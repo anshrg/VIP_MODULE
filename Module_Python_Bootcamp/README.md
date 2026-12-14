@@ -33,7 +33,7 @@ pip install jupyterlab numpy scipy matplotlib astropy
 Then get the course materials with [git](https://git-scm.com/downloads) and start Jupyter:
 
 ```bash
-git clone https://github.com/astroscar09/VIP_MODULE.git
+git clone https://github.com/anshrg/VIP_MODULE.git
 cd VIP_MODULE/Module_Python_Bootcamp
 jupyter lab
 ```
