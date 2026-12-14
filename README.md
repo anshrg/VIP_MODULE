@@ -3,7 +3,7 @@
 This repository holds the jupyter notebooks and data for the modules used in the Galaxy Evolution Vertically Integrated Program (GVIP). Students are asked to complete the modules in the following order: Python Bootcamp, Spectroscopy and then the Photometry. 
 
 ## Python Bootcamp
-A self-paced introduction to Python for students with little or no coding experience, meant to be completed **before the first day of class**. Work through the notebooks in `Module_Python_Bootcamp/` in order, from `00_Start_Here.ipynb` to `06_Putting_It_Together.ipynb`. See [`Module_Python_Bootcamp/README.md`](Module_Python_Bootcamp/README.md) for setup instructions and an overview. If you get stuck anywhere, skip ahead and bring your questions to office hours.
+A self-paced introduction to Python for students with little or no coding experience, meant to be completed **before the first day of class**. Work through the notebooks in `Module_Python_Bootcamp/` in order, from `00_Start_Here.ipynb` to `05_Plotting.ipynb`. See [`Module_Python_Bootcamp/README.md`](Module_Python_Bootcamp/README.md) for setup instructions and an overview. If you get stuck anywhere, skip ahead and bring your questions to office hours.
 
 
 ## Spectroscopy Module

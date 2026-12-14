@@ -11,11 +11,14 @@ Please work through these notebooks before the first day of class.
 | `03_Functions.ipynb` | Writing functions, `return` vs `print`, default and keyword arguments, docstrings, `import` |
 | `04_NumPy.ipynb` | Arrays, vectorized math, summary statistics, **boolean masks**, NaNs, loading text files, 2D arrays, integration |
 | `05_Plotting.ipynb` | Matplotlib: line, scatter, error bar, and histogram plots; multi-panel figures; displaying images; saving figures |
-| `06_Putting_It_Together.ipynb` | FITS files and astropy Tables, measuring a galaxy's redshift from a JWST spectrum, fitting models with `curve_fit` |
 
 Each notebook mixes short explanations with 🔮 *predict-the-output* prompts and ✏️ exercises (with expandable hints
 and "check yourself" answers). No later notebook depends on your exercise answers, so if you get stuck, move on and
 bring your question to office hours.
+
+**Please do not use AI tools (ChatGPT, Claude, Copilot, etc.) to write, fix, or explain the code in these notebooks.**
+The only exception is getting Python and Jupyter installed. The point of the bootcamp is for *you* to learn, and that
+happens in the struggle of figuring things out yourself. See `00_Start_Here.ipynb` for more on why.
 
 ## Setup
 
@@ -27,15 +30,22 @@ includes all of these. Alternatively:
 pip install jupyterlab numpy scipy matplotlib astropy
 ```
 
-Then download or clone this repository, open a terminal in this folder, and run `jupyter lab` (or `jupyter notebook`).
-Open `00_Start_Here.ipynb`. Its last section checks that everything is installed correctly.
+Then get the course materials with [git](https://git-scm.com/downloads) and start Jupyter:
+
+```bash
+git clone https://github.com/astroscar09/VIP_MODULE.git
+cd VIP_MODULE/Module_Python_Bootcamp
+jupyter lab
+```
+
+Open `00_Start_Here.ipynb`. It explains these steps in more detail (including how to get updates with `git pull`
+without losing your work), and its last section checks that everything is installed correctly.
 
 ## Data files
 
 | File | Used in | Description |
 |---|---|---|
 | `xy_data.txt` | 04, 05 | Two columns of simple (x, y) data |
-| `decay_data.txt` | 04, 05, 06 | Mass vs. time (with uncertainties) for a decaying radioactive sample |
+| `decay_data.txt` | 04, 05 | Mass vs. time (with uncertainties) for a decaying radioactive sample |
 | `m101_small.fits` | 05 | Optical image of the Pinwheel Galaxy (M101), binned and cropped |
-| `jwst_spectrum.fits` | 06 | JWST/NIRSpec prism spectrum of a z ≈ 3.3 galaxy from the CEERS survey |
 | `Hogg_Paper.pdf` | (follow-up assignment) | Hogg (1999), *Distance measures in cosmology* |
